@@ -1,6 +1,6 @@
 Coming soon!!
 
-I'm currently facing the problem that I cannot set the volume. I always receive an "Error 500" message.
+I'm currently facing the problem that I cannot set the volume. I always receive an "Error 500" error.
 
 As soon as I fixed it I will share more information and the commented Sketch!
 
