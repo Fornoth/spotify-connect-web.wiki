@@ -31,7 +31,7 @@ VOL = "http://[device_name]:4000/api/playback/volume";
 
 STATUS = "http://[device_name]:4000/api/info/status";
 
-{
+received data = "{
 
 "active": true,
 
@@ -43,11 +43,11 @@ STATUS = "http://[device_name]:4000/api/info/status";
 
 "shuffle": true
 
-}
+}"
 
 META = "http://[device_name]:4000/api/info/metadata";
 
-{
+received data = "{
 
 "album_name": "Bills",
 
@@ -71,4 +71,4 @@ META = "http://[device_name]:4000/api/info/metadata";
 
 "volume": 65535
 
-}
+}"
