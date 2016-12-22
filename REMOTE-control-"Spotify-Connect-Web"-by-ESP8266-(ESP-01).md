@@ -11,3 +11,9 @@ Current Sketch:
 Based on libraries:
 Display: https://github.com/squix78/esp8266-oled-ssd1306
 Keypad: https://www.youtube.com/watch?v=HE-PFaakFEE -> http://jlaservideo.com/project-downloads/
+
+
+What I tried so far:
+"{\n value: 1\n}","{\n "value": 1\n}","{value: 1}","{"value": 1}","value: 1","value": 1"...
+
+Setting the volume via any of the Android-apps works perfectly. So I guess when it's not that late I will manage to get it fully working!
