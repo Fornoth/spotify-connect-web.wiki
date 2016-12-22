@@ -18,4 +18,4 @@ Keypad: https://www.youtube.com/watch?v=HE-PFaakFEE -> http://jlaservideo.com/pr
 What I tried so far:
 "{\n value: 1\n}","{\n "value": 1\n}","{value: 1}","{"value": 1}","value: 1","value": 1"...
 
-Setting the volume via any of the Android-apps works perfectly. So I guess when it's not that late I will manage to get it fully working!
+Setting the volume via any of the Android-apps works perfectly. So I guess when it's not that late (2 am) I will manage to get it fully working!
