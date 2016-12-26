@@ -2,12 +2,11 @@ Coming soon!!
 
 Set Volume
 
-`String PostData = String("value=" + map(volume,0,100,0,65535));`
-
+	`String PostData = String("value=" + map(volume,0,100,0,65535));`
 	`client.println("POST /api/playback/volume HTTP/1.1");`
 	`client.println("Connection: close");`
 	`client.println("Content-Type: application/x-www-form-urlencoded; charset=UTF-8");`
-	`client.println("Host: mischpult:4000");`
+	`client.println("Host: [devicename]:4000");`
 	`client.println("Accept-Encoding: gzip");`
 	`client.println(String("Content-Length: ") + String(PostData.length()));`
 	`client.println();`
@@ -21,14 +20,14 @@ Next -Perv - Play - Pause...
 	`Serial.println(url);`
 	`WiFiClient client;`
 	`String msg = "";`
-	`if (!client.connect(host, port)) {`
+	`if (!client.connect([devicename], 4000)) {`
 		`return "";`
 	`}`
 
 
 	`// This will send the request to the server`
 	`client.println(String("GET ") + url + " HTTP/1.1");`
-	`client.println(String("Host: ") + host);`
+	`client.println(String("Host: ") + [devicename]);`
 	`client.println(String("Connection: close"));`
 	`client.println();`
 
