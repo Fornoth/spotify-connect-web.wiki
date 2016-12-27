@@ -77,8 +77,6 @@ struct URLs {
 	`if (!client.connect(host, port)) {`
 		`return "";`
 	`}`
-
-
 	`// This will send the request to the server`
 	`client.println(String("GET ") + url + " HTTP/1.1");`
 	`client.println(String("Host: ") + host);`
