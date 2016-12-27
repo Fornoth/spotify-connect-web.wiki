@@ -70,6 +70,7 @@ struct URLs {
 } urls;
 
 
+
 `String httpRequestGET(String url) {`
 	`Sprintln("GET" + url);`
 	`WiFiClient client;`
@@ -82,7 +83,6 @@ struct URLs {
 	`client.println(String("Host: ") + host);`
 	`client.println(String("Connection: close"));`
 	`client.println();`
-
 	`unsigned long timeout = millis();`
 	`while (client.available() == 0 && millis() - timeout < 5000) {}`
 	`while (client.available() != 0)`
@@ -94,8 +94,6 @@ struct URLs {
 	`Sprintln(msg);`
 	`return msg;`
 `}`
-
-
 
 
 Based on libraries:
