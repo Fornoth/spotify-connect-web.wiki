@@ -70,7 +70,6 @@ Next -Perv - Play - Pause...
 `} urls;`
 
 
-
 `String httpRequestGET(String url) {`
 	`Sprintln("GET" + url);`
 	`WiFiClient client;`
@@ -94,7 +93,6 @@ Next -Perv - Play - Pause...
 	`Sprintln(msg);`
 	`return msg;`
 `}`
-
 
 Based on libraries:
 Display: https://github.com/squix78/esp8266-oled-ssd1306
