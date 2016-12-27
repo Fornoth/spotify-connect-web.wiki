@@ -87,11 +87,12 @@ Next -Perv - Play - Pause...
 	`{`
 		`msg += client.readString();`
 		`delay(2);`
+
 	`}`
 	`client.stop();`
 	`Sprintln(msg);`
 	`return msg;`
-`}`
+	`}`
 
 Based on libraries:
 Display: https://github.com/squix78/esp8266-oled-ssd1306
