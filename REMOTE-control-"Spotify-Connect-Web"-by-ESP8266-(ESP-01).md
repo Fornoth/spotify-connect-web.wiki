@@ -59,16 +59,6 @@ Set Volume
 
 Next -Perv - Play - Pause...
 
-`struct URLs {`
-	`const char* STATUS = "/api/info/status";`
-	`const char* META = "/api/info/metadata";`
-	`const char* PLAY = "/api/playback/play";`
-	`const char* PAUSE = "/api/playback/pause";`
-	`const char* NEXT = "/api/playback/next";`
-	`const char* PREV = "/api/playback/prev";`
-	`const char* VOL = "/api/playback/volume";`
-`} urls;`
-
 `String httpRequestGET(String url) {`
 	`Sprintln("GET" + url);`
 	`WiFiClient client;`
@@ -87,12 +77,11 @@ Next -Perv - Play - Pause...
 	`{`
 		`msg += client.readString();`
 		`delay(2);`
-
 	`}`
 	`client.stop();`
 	`Sprintln(msg);`
 	`return msg;`
-	`}`
+`}`
 
 Based on libraries:
 Display: https://github.com/squix78/esp8266-oled-ssd1306
