@@ -59,41 +59,42 @@ Set Volume
 
 Next -Perv - Play - Pause...
 
-struct URLs {
-	const char* STATUS = "/api/info/status";
-	const char* META = "/api/info/metadata";
-	const char* PLAY = "/api/playback/play";
-	const char* PAUSE = "/api/playback/pause";
-	const char* NEXT = "/api/playback/next";
-	const char* PREV = "/api/playback/prev";
-	const char* VOL = "/api/playback/volume";
-} urls;
+`struct URLs {`
+	`const char* STATUS = "/api/info/status";`
+	`const char* META = "/api/info/metadata";`
+	`const char* PLAY = "/api/playback/play";`
+	`const char* PAUSE = "/api/playback/pause";`
+	`const char* NEXT = "/api/playback/next";`
+	`const char* PREV = "/api/playback/prev";`
+	`const char* VOL = "/api/playback/volume";`
+`} urls;`
 
 
 
-`String httpRequestGET(String url) {`
-	`Sprintln("GET" + url);`
-	`WiFiClient client;`
-	`String msg = "";`
-	`if (!client.connect(host, port)) {`
-		`return "";`
-	`}`
-	`// This will send the request to the server`
-	`client.println(String("GET ") + url + " HTTP/1.1");`
-	`client.println(String("Host: ") + host);`
-	`client.println(String("Connection: close"));`
-	`client.println();`
-	`unsigned long timeout = millis();`
-	`while (client.available() == 0 && millis() - timeout < 5000) {}`
-	`while (client.available() != 0)`
-	`{`
-		`msg += client.readString();`
-		`delay(2);`
-	`}`
-	`client.stop();`
-	`Sprintln(msg);`
-	`return msg;`
-`}`
+'String httpRequestGET(String url) {
+	Sprintln("GET" + url);
+	WiFiClient client;
+	String msg = "";
+	if (!client.connect(host, port)) {
+		return "";
+	}
+	// This will send the request to the server
+	client.println(String("GET ") + url + " HTTP/1.1");
+	client.println(String("Host: ") + host);
+	client.println(String("Connection: close"));
+	client.println();
+	unsigned long timeout = millis();
+	while (client.available() == 0 && millis() - timeout < 5000) {}
+	while (client.available() != 0)
+	{
+		msg += client.readString();
+		delay(2);
+	}
+	client.stop();
+	Sprintln(msg);
+	return msg;
+}'
+
 
 
 Based on libraries:
