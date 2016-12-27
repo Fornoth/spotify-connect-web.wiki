@@ -69,7 +69,6 @@ Next -Perv - Play - Pause...
 	`const char* VOL = "/api/playback/volume";`
 `} urls;`
 
-
 `String httpRequestGET(String url) {`
 	`Sprintln("GET" + url);`
 	`WiFiClient client;`
